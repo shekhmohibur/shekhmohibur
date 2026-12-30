@@ -6,12 +6,12 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:111827,100:0f172a&text=Shekh%20Mohibur%20Rahman&fontSize=42&fontColor=38bdf8&fontAlignY=40&desc=Full-Stack%20Web%20Developer&descAlignY=62&descSize=18&descColor=e2e8f0&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:111827,100:0f172a&text=Shekh%20Mohibur%20Rahman&fontSize=42&fontColor=38bdf8&fontAlignY=40&desc=Founder%20%26%20CEO%20%E2%80%94%20Piccoit&descAlignY=62&descSize=18&descColor=e2e8f0&animation=fadeIn" width="100%"/>
 
 <br/>
 
 <a href="https://smrx.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-mohibur.trivora.top-0f172a?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-smrx.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 &nbsp;
 <a href="https://github.com/shekhmohibur">
@@ -28,7 +28,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;React+%7C+Next.js+%7C+Node.js;Clean+architecture+%7C+Responsive+UI;Turning+ideas+into+useful+products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Python+%C2%B7+Django+%C2%B7+PostgreSQL;Founder+%26+CEO+%E2%80%94+Piccoit;Turning+ideas+into+useful+products" />
 
 </div>
 
@@ -36,14 +36,16 @@
 
 ## 👋 About Me
 
-I'm **Shekh Mohibur Rahman**, a Full-Stack Web Developer focused on building modern, reliable, and maintainable web applications. Founder & CEO of [Piccoit](https://piccoit.com) — a software company for business automation & IT solutions in Bangladesh.
+I'm **Shekh Mohibur Rahman**, **Founder & CEO of [Piccoit](https://piccoit.com)** — a software company for business automation & IT solutions, based in Gazipur, Dhaka, Bangladesh.
 
-I work primarily across the **frontend, backend, and database layers**, with an emphasis on practical architecture, responsive interfaces, and clean development workflows.
+I build practical web applications end to end: from the idea, through the backend and database, to deployment on a live server — and I keep them running.
 
 ```text
-Frontend        → React / Next.js / Tailwind CSS
-Backend         → Node.js / REST APIs
-Database        → MongoDB / Firebase
+Education       → Diploma in Engineering, Rangpur Polytechnic Institute (2024, CGPA 3.53)
+Backend         → Python / Django / REST APIs
+Frontend        → HTML / CSS / JavaScript / Tailwind CSS
+Database        → PostgreSQL
+Deployment      → Linux / VPS / Nginx
 Workflow        → Git / GitHub / VS Code
 ```
 
@@ -55,7 +57,7 @@ I enjoy taking an idea from **concept → interface → API → database → dep
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,firebase,git,github,vscode&perline=7" />
+<img src="https://skillicons.dev/icons?i=py,django,postgres,flask,js,html,css,tailwind,git,github,vscode,linux&perline=6" />
 
 </div>
 
@@ -67,35 +69,35 @@ I enjoy taking an idea from **concept → interface → API → database → dep
 <tr>
 <td width="50%">
 
-### Frontend Engineering
+### Backend Development
 
-Building responsive interfaces with reusable components and modern React architecture.
+Building APIs and application logic with Python and Django, designed around clear responsibilities and maintainability.
 
 **Focus**
 
-* React & Next.js
-* Responsive UI
-* Component architecture
-* API integration
-* Performance
-* Accessibility
+* Python & Django
+* REST APIs
+* Authentication
+* Business logic
+* PostgreSQL
+* Data validation
 
 </td>
 
 <td width="50%">
 
-### Backend Development
+### Frontend Engineering
 
-Building APIs and application logic designed around clear responsibilities and maintainability.
+Building responsive interfaces with HTML, CSS, JavaScript and Tailwind — clean layouts that work on any device.
 
 **Focus**
 
-* Node.js
-* REST APIs
-* Authentication
-* Business logic
-* MongoDB
-* Data validation
+* Responsive UI
+* Component structure
+* Tailwind CSS
+* JavaScript
+* API integration
+* Accessibility
 
 </td>
 </tr>
@@ -105,7 +107,7 @@ Building APIs and application logic designed around clear responsibilities and m
 
 ### Product Development
 
-Turning requirements into complete web applications rather than isolated UI screens.
+Turning requirements into complete, live web applications rather than isolated UI screens.
 
 **Focus**
 
@@ -119,18 +121,18 @@ Turning requirements into complete web applications rather than isolated UI scre
 
 <td width="50%">
 
-### Engineering Workflow
+### Deployment & Operations
 
-Keeping projects organized from the first commit through deployment and maintenance.
+Shipping applications to a live Linux server and keeping them running.
 
 **Focus**
 
+* Linux / VPS
+* Nginx
+* PostgreSQL
 * Git & GitHub
-* Clean code
 * Debugging
 * Documentation
-* Refactoring
-* Responsive development
 
 </td>
 </tr>
@@ -142,7 +144,7 @@ Keeping projects organized from the first commit through deployment and maintena
 
 <div align="center">
 
-### Building things that solve actual problems
+### Live products I built and run
 
 </div>
 
@@ -151,25 +153,35 @@ Keeping projects organized from the first commit through deployment and maintena
 
 <td width="50%">
 
-#### 🌐 Full-Stack Applications
+#### 🎙️ Talk2Air
 
-Complete web applications combining frontend interfaces, APIs, authentication, and databases.
+Anonymous voice & text chat — talk to strangers around the world, by voice or text.
+
+**Links**
+
+* 🌐 Live: [talk.piccoit.com](https://talk.piccoit.com/)
+* 💻 Repo: [shekhmohibur/talk2air](https://github.com/shekhmohibur/talk2air)
 
 **Stack**
 
-`React` `Next.js` `Node.js` `MongoDB`
+`Python` `Django` `PostgreSQL`
 
 </td>
 
 <td width="50%">
 
-#### 📊 Dashboards & Platforms
+#### 📧 Temp Mail
 
-Admin panels and management interfaces focused on usability, data organization, and responsive design.
+Disposable email addresses — get a temporary inbox in one click, no sign-up needed.
+
+**Links**
+
+* 🌐 Live: [temp.piccoit.com](https://temp.piccoit.com/)
+* 💻 Repo: [shekhmohibur/tempmail](https://github.com/shekhmohibur/tempmail)
 
 **Stack**
 
-`React` `Tailwind` `Firebase` `REST API`
+`Python` `Django` `PostgreSQL`
 
 </td>
 
@@ -178,25 +190,34 @@ Admin panels and management interfaces focused on usability, data organization, 
 
 <td width="50%">
 
-#### 🔐 Authentication Systems
+#### 📦 IT Inventory
 
-Secure application flows including registration, login, protected routes, and user-specific functionality.
+Enterprise IT inventory system — assets, employees, procurement, stock, assignment and licences in one place.
+
+**Links**
+
+* 🌐 Live: [it.piccoit.com](https://it.piccoit.com/)
+* 💻 Repo: [shekhmohibur/it-inventory](https://github.com/shekhmohibur/it-inventory)
 
 **Stack**
 
-`Next.js` `Firebase` `Node.js`
+`Python` `Django` `PostgreSQL`
 
 </td>
 
 <td width="50%">
 
-#### 🎨 Modern Interfaces
+#### 🎬 Clipmaker by Piccoit
 
-Clean, responsive interfaces designed around real user flows rather than template-based layouts.
+Turns long videos into short clips with subtitles — built for creators making short-form video.
+
+**Links**
+
+* 💻 Repo: [shekhmohibur/clipmaker](https://github.com/shekhmohibur/clipmaker)
 
 **Stack**
 
-`React` `Tailwind CSS` `JavaScript`
+`Python` `Flask` `FFmpeg` `Whisper`
 
 </td>
 
@@ -265,7 +286,7 @@ It's about choosing the **right tools**, keeping the architecture understandable
 
 <div align="center">
 
-`Next.js` · `TypeScript` · `Backend Architecture` · `Database Design` · `Performance` · `System Design`
+`Backend Architecture` · `Database Design` · `System Design` · `Performance` · `Django`
 
 </div>
 
@@ -285,7 +306,7 @@ If you have a product idea, existing application, or development opportunity, le
 
 <br/>
 
-<a href="https://mohibur.trivora.top">
+<a href="https://smrx.vercel.app">
 <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=0f172a" />
 </a>
 

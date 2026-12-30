@@ -21,6 +21,10 @@
 <a href="mailto:mohibur.rahman2003@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-0f172a?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+&nbsp;
+<a href="https://piccoit.com">
+  <img src="https://img.shields.io/badge/Piccoit-piccoit.com-0f172a?style=for-the-badge" />
+</a>
 
 <br/><br/>
 
@@ -32,7 +36,7 @@
 
 ## 👋 About Me
 
-I'm **Shekh Mohibur Rahman**, a Full-Stack Web Developer focused on building modern, reliable, and maintainable web applications.
+I'm **Shekh Mohibur Rahman**, a Full-Stack Web Developer focused on building modern, reliable, and maintainable web applications. Founder & CEO of [Piccoit](https://piccoit.com) — a software company for business automation & IT solutions in Bangladesh.
 
 I work primarily across the **frontend, backend, and database layers**, with an emphasis on practical architecture, responsive interfaces, and clean development workflows.
 
